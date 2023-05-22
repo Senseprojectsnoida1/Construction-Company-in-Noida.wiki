@@ -1,4 +1,6 @@
-![Construction Company in Noida](https://ibb.co/jDH0PGc)
+
+![The Importance of Quality Control in Construction](https://github.com/Senseprojectsnoida1/Construction-Company-in-Noida/assets/132569755/82f85023-3e90-4089-b8c9-ef355915dcdc)
+
 Quality control is a critical aspect of any construction project, ensuring that the end result meets the highest standards of safety, durability, and functionality. In the fast-paced construction industry, adhering to stringent quality control measures is vital to deliver projects successfully and earn the trust of clients. This blog explores the significance of quality control in construction and highlights its role in ensuring the long-term success of projects.
 
 ## **Understanding Quality Control in Construction:**
